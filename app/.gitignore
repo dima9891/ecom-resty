@@ -1,3 +1,5 @@
 *_temp/
 logs/
 nginx.conf.compiled
+data/
+!data/.gitkeep
